@@ -105,14 +105,19 @@
   /**
    * Initiate Pure Counter
    */
-  new PureCounter();
+  // Library hanya dimuat di beberapa halaman (mis. beranda)
+  if (typeof PureCounter !== 'undefined') {
+    new PureCounter();
+  }
 
   /**
    * Initiate glightbox
    */
-  const glightbox = GLightbox({
-    selector: '.glightbox'
-  });
+  if (typeof GLightbox !== 'undefined') {
+    GLightbox({
+      selector: '.glightbox'
+    });
+  }
 
   /**
    * Init swiper sliders
