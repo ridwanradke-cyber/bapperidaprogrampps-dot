@@ -3,7 +3,7 @@
     <div class="container-fluid container-xl position-relative d-flex align-items-center">
         <a href="{{ route('home') }}" class="logo d-flex align-items-center me-auto">
             <!-- Uncomment the line below if you also wish to use an image logo -->
-            <img src="assets/img/weblogo1.PNG" alt="" style="height: 100%; width: 100%;"/>
+            <img src="assets/img/weblogo1.png" alt="" style="height: 100%; width: 100%;"/>
             {{-- <h4 class="sitename" style="font-weight: bold; color:white">BAPPERIDA PPS</h4> --}}
         </a>
 
